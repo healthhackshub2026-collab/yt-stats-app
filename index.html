@@ -3,19 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>yt-stats</title>
+<title>yt-stats and NP50R Uploader</title>
 <style>
 body{max-width:720px;margin:40px auto;padding:0 16px;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1b1f24;background:#fff}
-h1{font-size:28px;margin-bottom:4px}p.muted{color:#667085;margin-top:0}a{color:#2f6fed}
+h1{font-size:28px;margin-bottom:4px}h2{font-size:20px;margin-top:28px}p.muted{color:#667085;margin-top:0}a{color:#2f6fed}
 </style>
 </head>
 <body>
-<h1>yt-stats</h1>
-<p class="muted">A private analytics tool for one creator's own YouTube channels.</p>
+<h1>yt-stats and NP50R Uploader</h1>
+<p class="muted">Two private tools used by one creator for their own YouTube channels.</p>
+<p>Both tools are used only by the channel owner, on the owner's own channels. They are not offered to the public
+and nobody else signs in to them.</p>
+
+<h2>yt-stats (analytics, read-only)</h2>
 <p>yt-stats reads YouTube Analytics for the channels its owner has signed in with, once a day, and turns the
 numbers into a short report: views, watch time, subscribers, audience countries, retention and revenue.
-It is used only by the channel owner and is not offered to the public.</p>
-<p>Access is read-only. yt-stats cannot upload, edit, delete or comment on anything on YouTube.</p>
+This tool is read-only. It cannot upload, edit, delete or comment on anything on YouTube.</p>
+
+<h2>NP50R Uploader (publishing)</h2>
+<p>NP50R Uploader is a script that runs on the owner's own computer. It publishes the owner's own finished videos
+to the owner's own five YouTube channels:</p>
+<ul>
+<li>uploads each video as <b>private</b> with a scheduled publish time (<code>videos.insert</code>), so the owner can still cancel before it goes live;</li>
+<li>sets the video's thumbnail (<code>thumbnails.set</code>);</li>
+<li>posts the owner's own first comment on the owner's own video after it goes live (<code>commentThreads.insert</code>);</li>
+<li>reads the status and publish time of those videos (<code>videos.list</code>);</li>
+<li>downloads the owner's own YouTube Analytics reach reports (YouTube Reporting API) to see which videos are shown to viewers.</li>
+</ul>
+<p>Every video is approved by the owner in a dashboard before it is uploaded. The tool never touches other people's
+channels or videos, never posts comments on other people's videos, and never uploads anything the owner has not approved.</p>
+
 <p><a href="privacy.html">Privacy policy</a></p>
 <p>Contact: healthhackshub2026@gmail.com</p>
 </body>
